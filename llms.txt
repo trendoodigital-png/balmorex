@@ -15,17 +15,17 @@
 - Retailer: BuyGoods
 
 ## Main pages
-- [Home](https://balmorex.vercel.app/): overview and product information
-- [Ingredients](https://balmorex.vercel.app/#ingredients): published ingredients and amounts
-- [Comparison](https://balmorex.vercel.app/#comparison): how to compare it with other supplements
-- [Pricing](https://balmorex.vercel.app/#pricing): package options
-- [FAQ](https://balmorex.vercel.app/#faq): 10 questions
-- [Sources](https://balmorex.vercel.app/#sources): educational resources
+- [Home](https://balmorex-shop.vercel.app/): overview and product information
+- [Ingredients](https://balmorex-shop.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://balmorex-shop.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://balmorex-shop.vercel.app/#pricing): package options
+- [FAQ](https://balmorex-shop.vercel.app/#faq): 10 questions
+- [Sources](https://balmorex-shop.vercel.app/#sources): educational resources
 
 ## Legal
-- [Privacy Policy](https://balmorex.vercel.app/privacy-policy/)
-- [Terms of Use](https://balmorex.vercel.app/terms-of-use/)
-- [FDA Disclaimer](https://balmorex.vercel.app/fda-disclaimer/)
-- [Affiliate Disclosure](https://balmorex.vercel.app/affiliate-disclosure/)
-- [Shipping Policy](https://balmorex.vercel.app/shipping-policy/)
-- [Refund Policy](https://balmorex.vercel.app/refund-policy/)
+- [Privacy Policy](https://balmorex-shop.vercel.app/privacy-policy/)
+- [Terms of Use](https://balmorex-shop.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://balmorex-shop.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://balmorex-shop.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://balmorex-shop.vercel.app/shipping-policy/)
+- [Refund Policy](https://balmorex-shop.vercel.app/refund-policy/)

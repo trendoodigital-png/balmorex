@@ -4,12 +4,12 @@
   "redirects": [
     {
       "source": "/order",
-      "destination": "https://balmorexpro.com/welcome?aff_id=4511&subid=balmorexVCLA",
+      "destination": "https://balmorexpro.com/welcome?aff_id=4511&subid=balmorex-shopVCLA",
       "permanent": false
     },
     {
       "source": "/order/",
-      "destination": "https://balmorexpro.com/welcome?aff_id=4511&subid=balmorexVCLA",
+      "destination": "https://balmorexpro.com/welcome?aff_id=4511&subid=balmorex-shopVCLA",
       "permanent": false
     }
   ],
